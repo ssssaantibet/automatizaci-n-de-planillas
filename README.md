@@ -12,17 +12,6 @@ A partir del archivo `ventas_sucias.csv`, el script procesa los registros y prod
 - **Datos limpios:** tabla normalizada con filtros activos y etiqueta `Sin dato` en campos vacíos no críticos.
 - **Para revisar:** registros incompletos (por ejemplo, `Falta cantidad`) separados automáticamente con su motivo para evitar borrarlos sin aviso.
 
-## Capturas del resultado generado
-
-### 1. Dashboard Resumen
-![Dashboard Resumen](01_resumen.png)
-
-### 2. Datos limpios (normalizados y con filtros)
-![Datos limpios](02_datos_limpios.png)
-
-### 3. Registros separados para revisión
-![Registros para revisar](03_para_revisar.png)
-
 ## Archivos del repositorio
 
 - `generar_datos_sucios.py`: genera el CSV ficticio con errores comunes para probar el flujo.
